@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>StarShield Forensics v0.4.0 — Deterministic Chromium/Electron Cache, Screenshot Provenance &amp; MCP Toolkit | Ziqi Xiao</title>
+  <title>StarShield Forensics v0.4.1 — Offline LevelDB .log/.ldb/MANIFEST, Container Structure Inspection &amp; MCP Toolkit | Ziqi Xiao</title>
   <meta name="description" content="Offline deterministic Chromium &amp; Electron IndexedDB/LevelDB .log WAL, Snappy .ldb SSTable &amp; MANIFEST parser, RFC 2083 PNG, ISO 10918 JPEG &amp; PDF container structure inspector, payment checksum validator, and zero-dependency Model Context Protocol (MCP) server (OpenSSF Silver #16602, Scorecard 8.0/10 with Fuzzing 10/10, SLSA Level 3, PyPI PEP 740) by Ziqi Xiao (@Ziqi)." />
   <style>
     :root {
@@ -224,42 +224,41 @@
 <body>
   <header class="topbar">
     <div class="topbar-inner">
-      <a href="#" class="brand">StarShield Forensics <span>CLEAN-ROOM TOOLKIT v0.4.0 · MCP STDIO · PYPI PEP 740 · OPENSSF SILVER · SCORECARD 8.0/10 · SLSA L3</span></a>
+      <a href="#" class="brand">StarShield Forensics <span>CLEAN-ROOM TOOLKIT v0.4.1 · MCP STDIO · PYPI PEP 740 · OPENSSF SILVER · SCORECARD 8.0/10 · SLSA L3</span></a>
       <nav class="nav-links">
         <a href="#architecture">Architecture</a>
         <a href="#boundaries">Epistemic Matrix</a>
-        <a href="#b2b">Pre-Action Workpapers</a>
-        <a href="#collaborate">Research & Consultancy</a>
+        <a href="#b2b">Sample Workpaper</a>
+        <a href="#collaborate">Verification &amp; Benchmarks</a>
       </nav>
     </div>
   </header>
 
   <main class="container">
     <section class="hero">
-      <div class="eyebrow">MIT (REUSE 3.3) · Zero-Dep MCP Server · PyPI PEP 740 &amp; Homebrew Tap · OpenSSF Silver (#16602, 226%) · OSPS Baseline Level 3 · Scorecard 8.0/10 (Fuzzing 10/10) · SLSA Level 3</div>
-      <h1>Deterministic Chromium &amp; Electron Cache Carving, Screenshot Container Provenance &amp; Privacy-Masked MCP Toolkit</h1>
+      <div class="eyebrow">MIT (REUSE 3.3) · Zero-Dep MCP Server · PyPI PEP 740 &amp; Homebrew Tap · OpenSSF Silver (#16602, 226%) · Scorecard 8.0/10 (Fuzzing 10/10) · SLSA Level 3</div>
+      <h1>Offline Chromium &amp; Electron LevelDB Carving, Container Structure Inspection &amp; Structural MCP Toolkit</h1>
       <p class="subtitle">
-        <code>starshield-forensics v0.4.0</code> (try instantly via <code>uvx --from starshield-forensics starshield demo</code>, mount in Claude Desktop / Cursor / Antigravity via <code>uvx --from starshield-forensics starshield mcp</code>, install via <code>pip install starshield-forensics</code> or <code>brew install Ziqi/tap/starshield-forensics</code>, or run air-gapped <code>starshield.pyz</code>) is a cryptographically signed, bit-for-bit reproducible binary inspection CLI, Python library, and read-only MCP server for FinTech/e-commerce screenshot &amp; PDF container screening (PNG <code>iCCP</code>, JPEG <code>APP2</code>/<code>8BIM</code> &amp; PDF <code>%%EOF</code> revisions), developer diagnostics on corrupted local Chrome &amp; Electron (<code>Microsoft Teams</code>, <code>Slack</code>) LevelDB <code>.log</code> WAL + Snappy <code>.ldb</code> SSTable + <code>MANIFEST</code> caches, and byte-offset-cited payment-dispute triage.
+        <code>starshield-forensics v0.4.1</code> (try instantly via <code>uvx --from starshield-forensics starshield demo</code>, mount in Claude Desktop / Cursor / Antigravity via <code>uvx --from 'starshield-forensics==0.4.1' starshield mcp</code>, install via <code>pip install starshield-forensics</code> or <code>brew install Ziqi/tap/starshield-forensics</code>, or run air-gapped <code>starshield.pyz</code>) is a cryptographically signed, bit-for-bit reproducible binary inspection CLI, Python library, and read-only MCP server for PNG/JPEG/PDF container structure inspection (PNG <code>iCCP</code>, JPEG <code>APP2</code>/<code>8BIM</code> &amp; PDF <code>%%EOF</code> revisions — observation only, not forgery detection), developer diagnostics on corrupted local Chrome &amp; Electron (<code>Microsoft Teams</code>, <code>Slack</code>) LevelDB <code>.log</code> WAL + Snappy <code>.ldb</code> SSTable + <code>MANIFEST</code> caches, and byte-offset-cited evidentiary pre-screening.
       </p>
       <div class="author-bar">
         <div>
-          <strong>Ziqi Xiao</strong> · Independent Security Architect & Digital Forensics Researcher
+          <strong>Ziqi Xiao</strong> · Independent Security Architect &amp; Digital Forensics Researcher
         </div>
         <div style="margin-left:auto; display:flex; gap:10px; flex-wrap:wrap;">
-          <a class="btn btn-primary" href="https://pypi.org/project/starshield-forensics/" target="_blank" rel="noopener">PyPI v0.4.0 (PEP 740)</a>
+          <a class="btn btn-primary" href="https://pypi.org/project/starshield-forensics/" target="_blank" rel="noopener">PyPI v0.4.1 (PEP 740)</a>
           <a class="btn btn-outline" href="https://github.com/Ziqi/homebrew-tap" target="_blank" rel="noopener">Homebrew Tap (Ziqi/tap)</a>
           <a class="btn btn-outline" href="https://glama.ai/mcp/servers/Ziqi/starshield-forensics" target="_blank" rel="noopener">Glama MCP Sandbox (Verified)</a>
-          <a class="btn btn-outline" href="https://github.com/Ziqi/starshield-forensics/releases/latest" target="_blank" rel="noopener">GitHub Release v0.4.0 (.pyz)</a>
+          <a class="btn btn-outline" href="https://github.com/Ziqi/starshield-forensics/releases/latest" target="_blank" rel="noopener">GitHub Release v0.4.1 (.pyz)</a>
           <a class="btn btn-outline" href="https://www.bestpractices.dev/projects/16602" target="_blank" rel="noopener">OpenSSF Silver (#16602 · 226%)</a>
-          <a class="btn btn-outline" href="https://github.com/Ziqi/starshield-forensics/blob/main/SECURITY.md#5-openssf-osps-baseline-level-3--eu-cyber-resilience-act-cra-alignment" target="_blank" rel="noopener">OSPS Baseline Level 3 (EU CRA)</a>
+          <a class="btn btn-outline" href="https://github.com/Ziqi/starshield-forensics/blob/main/SECURITY.md" target="_blank" rel="noopener">Security Policy &amp; SBOM</a>
           <a class="btn btn-outline" href="https://github.com/Ziqi/starshield-forensics/actions/workflows/scorecard.yml" target="_blank" rel="noopener">OpenSSF Scorecard (8.0/10)</a>
           <a class="btn btn-outline" href="https://github.com/Ziqi/starshield-forensics/actions/workflows/cflite.yml" target="_blank" rel="noopener">ClusterFuzzLite (Fuzzing 10/10)</a>
           <a class="btn btn-outline" href="https://github.com/Ziqi/starshield-forensics/attestations" target="_blank" rel="noopener">SLSA L3 &amp; Sigstore Attestations</a>
-          <a class="btn btn-outline" href="https://github.com/Ziqi/starshield-forensics/blob/main/VALIDATION_REPORT_FSR_ISO17025.md" target="_blank" rel="noopener">UK FSR (FSA – DIG 100) / ISO 17025</a>
+          <a class="btn btn-outline" href="https://github.com/Ziqi/starshield-forensics/blob/main/VALIDATION_REPORT_FSR_ISO17025.md" target="_blank" rel="noopener">Cross-Tool Validation (611 Vectors)</a>
           <a class="btn btn-outline" href="https://doi.org/10.5281/zenodo.24145804" target="_blank" rel="noopener">Zenodo DOI: 10.5281/zenodo.24145804</a>
           <a class="btn btn-outline" href="https://archive.softwareheritage.org/swh:1:snp:4ed5efecab5e40975e75a5c5107b63121b1df60a;origin=https://github.com/Ziqi/starshield-forensics" target="_blank" rel="noopener">SWHID: swh:1:snp:4ed5efec</a>
           <a class="btn btn-outline" href="./Sample_Evidentiary_Triage_Workpaper.pdf" target="_blank" rel="noopener">Sample Workpaper (PDF)</a>
-          <a class="btn btn-outline" href="#collaborate">Pilot &amp; Research Scope</a>
         </div>
       </div>
       <div class="notice">
@@ -383,22 +382,22 @@
     </section>
 
     <section id="b2b" class="section-card">
-      <h2>3. Pre-Action &amp; PSP/FOS Evidentiary Triage for UK &amp; HK Dispute Practices</h2>
+      <h2>3. Auditable Offset-Cited Pre-Screening Schedules</h2>
       <p style="color:var(--muted);">
-        In UK Authorized Push Payment (APP) reimbursement claims—strictly within <strong>PSR Specific Direction 20</strong> Faster Payments scope (for consumers, micro-enterprises, and small charities with annual income under &pound;1m where funds reach a <em>recipient account not controlled by the consumer</em>) and <strong>Financial Ombudsman Service (FOS)</strong> fairness reviews—as well as commercial supplier invoice-diversion disputes, solicitors require auditable, byte-offset-cited factual schedules rather than unstructured screenshot bundles.
+        In commercial supplier invoice-diversion investigations and Authorized Push Payment (APP) dispute reviews, investigators and legal teams require auditable, byte-offset-cited factual schedules separating raw client cache observations from unverified external state rather than unstructured screenshot bundles.
       </p>
       <p style="color:var(--muted);">
-        Engagements operate strictly on <strong>pre-agreed fixed-fee tiers by artifact volume (non-contingent)</strong> under written UK GDPR Data Processing terms, with a <strong>law-firm local execution option</strong> where the stdlib-only parser runs directly on the firm's workstation (subject to DPO assessment for any remote VDI or pseudonymized output review). Inspect the reproducible 2-page <a href="./Sample_Evidentiary_Triage_Workpaper.pdf" target="_blank" rel="noopener"><strong>100% synthetic Sample Evidentiary Triage Workpaper (PDF)</strong></a> directly in your browser.
+        Because <code>starshield-forensics</code> executes strictly offline using the Python &ge; 3.10 standard library only, endpoint responders can run <code>starshield precheck</code> and <code>starshield parse-leveldb-store</code> directly on air-gapped jump hosts without transmitting raw client artifacts externally. Inspect the reproducible 2-page <a href="./Sample_Evidentiary_Triage_Workpaper.pdf" target="_blank" rel="noopener"><strong>100% synthetic Sample Evidentiary Triage Workpaper (PDF)</strong></a> directly in your browser.
       </p>
     </section>
 
     <section id="collaborate" class="section-card">
-      <h2>4. Open-Source Code, Synthetic Benchmark Suite &amp; Pilot Inquiries</h2>
+      <h2>4. Open-Source Releases, Cross-Tool Validation &amp; Synthetic Benchmarks</h2>
       <div class="cta-grid">
         <div class="cta-box">
-          <h3>1. Open-Source CLI &amp; MCP Server (<code>v0.4.0</code> · PyPI PEP 740 · SLSA L3)</h3>
+          <h3>1. Open-Source CLI &amp; MCP Server (<code>v0.4.1</code> · PyPI PEP 740 · SLSA L3)</h3>
           <p style="color:var(--muted); font-size:0.9rem;">
-            Try instantly via <code>uvx --from starshield-forensics starshield demo</code>, mount in AI IDEs via <code>uvx --from starshield-forensics starshield mcp</code> (8 read-only structural tools, HMAC-masked by default), install via <code>pip install starshield-forensics</code> or <code>brew install Ziqi/tap/starshield-forensics</code>, or run single-file <code>starshield.pyz</code>. Backed by ISO/IEC 5962 SPDX 2.3 SBOM, FSFE REUSE 3.3, OpenSSF <code>SECURITY-INSIGHTS.yml</code> &amp; OSPS Baseline Level 3, OpenSSF Silver (<code>#16602</code>, 226%), Scorecard (<code>8.0/10</code>) with ClusterFuzzLite/Atheris continuous fuzzing, Concept DOI <code>10.5281/zenodo.24145804</code> (currently resolves to archived <code>v0.3.7</code>), UNESCO SWHID <code>swh:1:snp:4ed5efec...</code>, and 74 adversarial, canary &amp; MCP unit tests.
+            Try instantly via <code>uvx --from starshield-forensics starshield demo</code>, mount in AI IDEs via <code>uvx --from 'starshield-forensics==0.4.1' starshield mcp</code> (8 read-only structural tools, HMAC-masked by default), install via <code>pip install starshield-forensics</code> or <code>brew install Ziqi/tap/starshield-forensics</code>, or run single-file <code>starshield.pyz</code>. Backed by runner-built reproducible distributions, ISO/IEC 5962 SPDX 2.3 SBOM, FSFE REUSE 3.3, OpenSSF <code>SECURITY-INSIGHTS.yml</code>, OpenSSF Silver (<code>#16602</code>, 226%), Scorecard (<code>8.0/10</code>) with ClusterFuzzLite/Atheris continuous fuzzing, Concept DOI <code>10.5281/zenodo.24145804</code> (currently resolves to archived <code>v0.3.7</code>), and UNESCO SWHID <code>swh:1:snp:4ed5efec...</code>.
           </p>
           <div style="display:flex; gap:8px; flex-wrap:wrap;">
             <a class="btn btn-outline" href="https://pypi.org/project/starshield-forensics/" target="_blank" rel="noopener">PyPI Package</a>
@@ -406,23 +405,23 @@
           </div>
         </div>
         <div class="cta-box">
-          <h3>2. UK FSR (FSA – DIG 100) / ISO 17025 Validation &amp; Bench-24</h3>
+          <h3>2. Cross-Tool &amp; Specification Validation (<code>611</code> Vectors) &amp; Bench-24</h3>
           <p style="color:var(--muted); font-size:0.9rem;">
-            542 deterministic test vectors cross-validated against Google <code>dfindexeddb 20260210</code> &amp; <code>Pillow 13.0.0</code> (structured in alignment with the UK FSR Statutory Code of Practice <code>FSA – DIG 100</code> [superseding <code>FSR-C-107</code>] &amp; <code>ISO/IEC 17025</code> Clause 7.2.2 to assist accredited labs, not a claim of lab accreditation), plus 24 seeded <code>StarShield-Bench-24</code> cases and 12 OWASP GenAI PR #119 cases.
+            <code>611</code> deterministic test vectors (<code>13</code> external differential vectors cross-checked against Google <code>dfindexeddb 20260210</code> &amp; <code>Pillow 13.0.0</code>, including upstream CRC32C finding <code>google/dfindexeddb#92</code>, plus <code>598</code> format specification and ISO check-digit vectors; engineering verification record, not lab accreditation), alongside 24 seeded <code>StarShield-Bench-24</code> cases.
           </p>
           <div style="display:flex; gap:8px; flex-wrap:wrap;">
-            <a class="btn btn-outline" href="https://github.com/Ziqi/starshield-forensics/blob/main/VALIDATION_REPORT_FSR_ISO17025.md" target="_blank" rel="noopener">FSA – DIG 100 / ISO 17025 Report</a>
+            <a class="btn btn-outline" href="https://github.com/Ziqi/starshield-forensics/blob/main/VALIDATION_REPORT_FSR_ISO17025.md" target="_blank" rel="noopener">Cross-Tool Validation Summary</a>
             <a class="btn btn-outline" href="https://github.com/Ziqi/starshield-forensics/tree/main/benchmark">Benchmark Suite</a>
           </div>
         </div>
         <div class="cta-box">
-          <h3>3. Scoped Fixed-Fee Law Firm &amp; DFIR Pilots</h3>
+          <h3>3. Clean-Room Corrupted LevelDB Challenge &amp; Workpaper</h3>
           <p style="color:var(--muted); font-size:0.9rem;">
-            Client IT runs <code>python3 starshield.pyz precheck</code> locally in 10s first (<code>£0</code> if compacted <code>NO_GO</code>; <code>£850</code> on Firm PO / Net-7 for 3-day Micro-Pilot; <code>£1,650–£3,500</code> Standard Tiers). Never post client data on public GitHub Issues.
+            Reproduce multi-level <code>MANIFEST</code> replay, 1-bit Snappy SSTable CRC32C quarantine, and <code>0x00</code> tombstone history recovery in 10 seconds on the bundled <code>&lt; 16 KB</code> clean-room challenge store (<code>examples/corrupted_leveldb_challenge</code>). Never post real incident data on public GitHub Issues.
           </p>
           <div style="display:flex; gap:8px; flex-wrap:wrap;">
             <a class="btn btn-primary" href="./Sample_Evidentiary_Triage_Workpaper.pdf" target="_blank" rel="noopener">Sample Workpaper (PDF)</a>
-            <a class="btn btn-outline" href="https://github.com/Ziqi/starshield-forensics/issues/new?title=Public%20Technical%20Question%20(No%20Client%20Data)">Public Tech Issues (No Client Data)</a>
+            <a class="btn btn-outline" href="https://github.com/Ziqi/starshield-forensics/tree/main/examples" target="_blank" rel="noopener">Corrupted LevelDB Challenge</a>
           </div>
         </div>
       </div>
