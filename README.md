@@ -22,6 +22,10 @@
   - **PyPI Package (PEP 740 Attested) & Homebrew Tap:** [`pip install starshield-forensics`](https://pypi.org/project/starshield-forensics/) · [`Latest Release (v0.4.1)`](https://github.com/Ziqi/starshield-forensics/releases/latest) · `brew install Ziqi/tap/starshield-forensics`
   - **Cross-Tool & Specification Validation (`611` Vectors):** [`Cross-Tool & Specification Validation Summary`](https://github.com/Ziqi/starshield-forensics/blob/main/VALIDATION_REPORT_FSR_ISO17025.md) *(`13` external differential vectors vs Google `dfindexeddb` & `Pillow` + `598` specification & check-digit vectors)*
   - **Zenodo Archival DOI & UNESCO SWHID:** [`10.5281/zenodo.24145804`](https://doi.org/10.5281/zenodo.24145804) *(currently resolves to archived `v0.3.7`: [`10.5281/zenodo.24156262`](https://doi.org/10.5281/zenodo.24156262))* · [`swh:1:snp:4ed5efecab5e40975e75a5c5107b63121b1df60a`](https://archive.softwareheritage.org/swh:1:snp:4ed5efecab5e40975e75a5c5107b63121b1df60a;origin=https://github.com/Ziqi/starshield-forensics)
+- **Independent DFIR Directory & Newsletter Mentions:** Featured in [**This Week in 4n6 — Week 48 (2026)**](https://thisweekin4n6.com/2026/11/29/week-48-2026/) *(Forensic Analysis & Software Releases)* and listed in the [**Forensic Focus Tool Directory**](https://www.forensicfocus.com/)
+- **Production Downstream Case Study & Crash-Recovery Runbook:**
+  - [**Catching Doctored Lab-Report PDFs & Photoshopped Certificates (0% Poster False Positives) with StarShield & RFC 3161**](https://dev.to/sinoziqi/catching-doctored-lab-report-pdfs-photoshopped-certificates-0-poster-false-positives-with-3o3o) *(clean-room downstream production case study)*
+  - [**Recovering Lost Chrome Extension Data from Snappy `.ldb` Files — Read-Only & Zero C++ Compiler**](https://dev.to/sinoziqi/recovering-lost-chrome-extension-data-onetab-encrypted-wallet-vaults-excalidraw-from-snappy-2an9)
 - **Sample Clean-Room Evidentiary Workpaper (PDF, archived `v0.3.8` sample):** [`Sample_Evidentiary_Triage_Workpaper.pdf`](./Sample_Evidentiary_Triage_Workpaper.pdf) *(100% synthetic supplier-invoice benchmark scenario; zero real case data)*
 
 ---
