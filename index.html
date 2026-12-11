@@ -124,6 +124,43 @@
     }
     .btn-primary { background: var(--accent); color: #ffffff; border: none; }
     .btn-outline { border: 1px solid var(--border); color: var(--ink); background: #ffffff; }
+    .btn-star { background: #0f172a; color: #ffffff; border: 1px solid #0f172a; }
+    .btn-star:hover { background: #1e293b; }
+    .install-strip {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 10px;
+      padding: 14px 16px;
+      margin: 0 0 20px;
+      background: #f8fafc;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+    }
+    .cmd-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: #ffffff;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 6px 10px;
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 0.83rem;
+      max-width: 100%;
+      overflow-x: auto;
+    }
+    .cmd-copy {
+      border: 1px solid var(--border);
+      background: var(--accent-soft);
+      color: var(--accent);
+      border-radius: 6px;
+      padding: 3px 8px;
+      font-size: 0.76rem;
+      font-weight: 600;
+      cursor: pointer;
+      white-space: nowrap;
+    }
     .kpi-grid {
       display: grid;
       grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
@@ -241,16 +278,28 @@
       <p class="subtitle">
         <code>starshield-forensics v0.4.1</code> (try instantly via <code>uvx --from starshield-forensics starshield demo</code>, mount in Claude Desktop / Cursor / Antigravity via <code>uvx --from 'starshield-forensics==0.4.1' starshield mcp</code>, install via <code>pip install starshield-forensics</code> or <code>brew install Ziqi/tap/starshield-forensics</code>, or run air-gapped <code>starshield.pyz</code>) is a cryptographically signed, bit-for-bit reproducible binary inspection CLI, Python library, and read-only MCP server for PNG/JPEG/PDF container structure inspection (PNG <code>iCCP</code>, JPEG <code>APP2</code>/<code>8BIM</code> &amp; PDF <code>%%EOF</code> revisions — observation only, not forgery detection), developer diagnostics on corrupted local Chrome &amp; Electron (<code>Microsoft Teams</code>, <code>Slack</code>) LevelDB <code>.log</code> WAL + Snappy <code>.ldb</code> SSTable + <code>MANIFEST</code> caches, and byte-offset-cited evidentiary pre-screening.
       </p>
+      <div class="install-strip" aria-label="Quick offline install and GitHub repository">
+        <div class="cmd-pill">
+          <span>pip install starshield-forensics</span>
+          <button type="button" class="cmd-copy" data-copy="pip install starshield-forensics">Copy</button>
+        </div>
+        <div class="cmd-pill">
+          <span>uvx --from starshield-forensics starshield demo</span>
+          <button type="button" class="cmd-copy" data-copy="uvx --from starshield-forensics starshield demo">Copy</button>
+        </div>
+        <a class="btn btn-star" style="margin-left:auto;" href="https://github.com/Ziqi/starshield-forensics" target="_blank" rel="noopener">&#9733; Star on GitHub (Ziqi/starshield-forensics)</a>
+      </div>
       <div class="author-bar">
         <div>
           <strong>Ziqi Xiao</strong> · Independent Security Architect &amp; Digital Forensics Researcher
         </div>
         <div style="margin-left:auto; display:flex; gap:10px; flex-wrap:wrap;">
-          <a class="btn btn-primary" href="https://pypi.org/project/starshield-forensics/" target="_blank" rel="noopener">PyPI v0.4.1 (PEP 740)</a>
+          <a class="btn btn-primary" href="https://pypi.org/project/starshield-forensics/" target="_blank" rel="noopener">PyPI v0.4.1 (PEP 740 &middot; 4,100+ Package &amp; Mirror Pulls)</a>
           <a class="btn btn-outline" href="https://thisweekin4n6.com/2026/11/29/week-48-2026/" target="_blank" rel="noopener">Featured: This Week in 4n6 (Week 48)</a>
           <a class="btn btn-outline" href="https://www.forensicfocus.com/dfir-tool-directory/" target="_blank" rel="noopener">Forensic Focus Tool Directory</a>
           <a class="btn btn-outline" href="https://github.com/Ziqi/homebrew-tap" target="_blank" rel="noopener">Homebrew Tap (Ziqi/tap)</a>
           <a class="btn btn-outline" href="https://glama.ai/mcp/servers/Ziqi/starshield-forensics" target="_blank" rel="noopener">Glama MCP Sandbox (Verified)</a>
+          <a class="btn btn-outline" href="https://github.com/TensorBlock/awesome-mcp-servers/pull/8261" target="_blank" rel="noopener">TensorBlock MCP Index (Verified #8261)</a>
           <a class="btn btn-outline" href="https://github.com/Ziqi/starshield-forensics/releases/latest" target="_blank" rel="noopener">GitHub Release v0.4.1 (.pyz)</a>
           <a class="btn btn-outline" href="https://www.bestpractices.dev/projects/16602" target="_blank" rel="noopener">OpenSSF Silver (#16602 · 226%)</a>
           <a class="btn btn-outline" href="https://github.com/Ziqi/starshield-forensics/blob/main/SECURITY.md" target="_blank" rel="noopener">Security Policy &amp; SBOM</a>
@@ -437,12 +486,36 @@
             <a class="btn btn-outline" href="https://thisweekin4n6.com/2026/11/29/week-48-2026/" target="_blank" rel="noopener">This Week in 4n6 (Week 48)</a>
           </div>
         </div>
+        <div class="cta-box">
+          <h3>5. Sister Project: TruthLens OpenAudit &amp; 804-Record Verification Observatory</h3>
+          <p style="color:var(--muted); font-size:0.9rem;">
+            Need deterministic pre-submission arithmetic &amp; container verification for scientific spreadsheets (<code>.xlsx</code> XML float caches), GraphPad Prism <code>.pzfx</code>, vector PDF bar-dot coordinates, ClinicalTrials.gov v2 disclosures, or LLM benchmark tables? Explore our zero-dependency sister toolkit (<code>pip install truthlens-openaudit</code>, OpenSSF Silver <code>#17730</code>, 13-tool MCP) and its client-side 804-record public ledger.
+          </p>
+          <div style="display:flex; gap:8px; flex-wrap:wrap;">
+            <a class="btn btn-primary" href="https://ziqi.github.io/truthlens-openaudit/" target="_blank" rel="noopener">804-Record Public Observatory</a>
+            <a class="btn btn-outline" href="https://github.com/Ziqi/truthlens-openaudit" target="_blank" rel="noopener">&#9733; GitHub (truthlens-openaudit)</a>
+          </div>
+        </div>
       </div>
     </section>
 
     <footer>
-      &copy; 2026 Ziqi Xiao (<code>@Ziqi</code>). Released under MIT License · Zero External Trackers.
+      &copy; 2026 Ziqi Xiao (<code>@Ziqi</code>). Released under MIT License · Zero External Trackers · Sister Project: <a href="https://ziqi.github.io/truthlens-openaudit/" target="_blank" rel="noopener" style="color:var(--accent); text-decoration:none;">TruthLens OpenAudit Observatory</a>.
     </footer>
   </main>
+  <script>
+    document.querySelectorAll('.cmd-copy').forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        var cmd = btn.getAttribute('data-copy') || '';
+        if (navigator.clipboard && cmd) {
+          navigator.clipboard.writeText(cmd).then(function () {
+            var prev = btn.textContent;
+            btn.textContent = 'Copied';
+            setTimeout(function () { btn.textContent = prev; }, 1600);
+          });
+        }
+      });
+    });
+  </script>
 </body>
 </html>
