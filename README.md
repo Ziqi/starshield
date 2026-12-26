@@ -7,7 +7,7 @@
 [![OpenSSF Best Practices](https://www.bestpractices.dev/projects/16602/badge)](https://www.bestpractices.dev/projects/16602)
 [![SLSA 3](https://slsa.dev/images/gh-badge-level3.svg)](https://github.com/Ziqi/starshield-forensics/attestations)
 
-**Models extract; deterministic code decides.** Static documentation portal (<https://ziqi.github.io/starshield/>), OpenSSF Scorecard endpoint (`8.0 / 10`), and synthetic pre-screening workpaper archive for **[`Ziqi/starshield-forensics`](https://github.com/Ziqi/starshield-forensics)** (`v0.6.0` · pure `Python >= 3.10` stdlib · `0` dependencies).
+Static documentation portal (<https://ziqi.github.io/starshield/>), OpenSSF Scorecard endpoint (`8.0 / 10`), and synthetic pre-screening workpaper archive for **[`Ziqi/starshield-forensics`](https://github.com/Ziqi/starshield-forensics)** (`v0.6.0` · pure `Python >= 3.10` stdlib · `0` dependencies).
 
 ## 1. Quickstart (`starshield-forensics`)
 
